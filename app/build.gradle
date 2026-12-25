@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
  namespace 'com.coolkid.crusherfinder'
  compileSdk 35
- defaultConfig { applicationId 'com.coolkid.crusherfinder'; minSdk 26; targetSdk 35; versionCode (System.getenv('CRUSHER_VERSION_CODE') ?: '2').toInteger(); versionName (System.getenv('CRUSHER_VERSION_NAME') ?: '0.1.1-beta') }
+ defaultConfig { applicationId 'com.coolkid.crusherfinder'; minSdk 26; targetSdk 35; versionCode = (System.getenv('CRUSHER_VERSION_CODE') ?: '2').toInteger(); versionName = (System.getenv('CRUSHER_VERSION_NAME') ?: '0.1.1-beta') }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
  signingConfigs {
   release {
